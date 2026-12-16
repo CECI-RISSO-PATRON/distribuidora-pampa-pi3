@@ -2,7 +2,7 @@
 
 > Documento de diagnóstico (Paso 1). Describe el workflow **tal como lo dejó el freelance**, sin modificaciones.
 > Fuente: lectura del archivo `workflows/original/distribuidora-pampa-original.json`.
-> Pendiente: confirmar este mapa corriendo los pedidos de prueba en n8n.
+
 
 ---
 
